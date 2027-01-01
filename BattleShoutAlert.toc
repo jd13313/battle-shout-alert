@@ -3,6 +3,6 @@
 ## Notes: Warns you when Battle Shout is missing in combat.
 ## Version: 1.0
 ## SavedVariablesPerCharacter: BattleShoutAlertDB
-## Author: jd13313
+## Author: BigAlf
 
 BattleShoutAlert.lua
