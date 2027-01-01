@@ -31,6 +31,9 @@ text:SetText("BATTLE SHOUT!")
 -- Refresh expiresAt from the real buff when the game lets us see it.
 local function readBuff()
     local restricted = C_Secrets and C_Secrets.ShouldAurasBeSecret and C_Secrets.ShouldAurasBeSecret()
+    if C_Secrets and C_Secrets.ShouldSpellAuraBeSecret then
+        restricted = C_Secrets.ShouldSpellAuraBeSecret(spellName)
+    end
     local ok, aura = pcall(C_UnitAuras.GetAuraDataBySpellName, "player", spellName, "HELPFUL")
     if not ok then return end
 
