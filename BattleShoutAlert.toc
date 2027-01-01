@@ -1,8 +1,0 @@
-## Interface: 16001
-## Title: Battle Shout Alert
-## Notes: Warns you when Battle Shout is missing in combat.
-## Version: 1.0
-## SavedVariablesPerCharacter: BattleShoutAlertDB
-## Author: jd13313
-
-BattleShoutAlert.lua
